@@ -1,0 +1,13 @@
+{
+  "brand": "247 Rapid Plumbing USA",
+  "domain": "https://247rapidplumbingusa.com",
+  "trackingPhoneDisplay": "(800) 555-0199",
+  "trackingPhoneHref": "tel:+18005550199",
+  "network": "pending",
+  "cities": [
+    { "slug": "kerrville-tx", "name": "Kerrville", "state": "TX", "tier": 3 },
+    { "slug": "boerne-tx", "name": "Boerne", "state": "TX", "tier": 3 },
+    { "slug": "seguin-tx", "name": "Seguin", "state": "TX", "tier": 2 },
+    { "slug": "waxahachie-tx", "name": "Waxahachie", "state": "TX", "tier": 2 }
+  ]
+}
