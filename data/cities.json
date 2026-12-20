@@ -1,0 +1,50 @@
+
+  {
+    "city": "New Braunfels",
+    "zip_codes": ["78130", "78132"],
+    "water_hardness": "Hard",
+    "soil_type": "Clay loam",
+    "freeze_risk": "Moderate",
+    "nearby_cities": ["San Antonio", "San Marcos"]
+  },
+  {
+    "city": "San Marcos",
+    "zip_codes": ["78666", "78667"],
+    "water_hardness": "Moderate",
+    "soil_type": "Blackland clay",
+    "freeze_risk": "Moderate",
+    "nearby_cities": ["New Braunfels", "Austin"]
+  },
+  {
+    "city": "Georgetown",
+    "zip_codes": ["78626", "78633"],
+    "water_hardness": "Hard",
+    "soil_type": "Rocky, limestone",
+    "freeze_risk": "Moderate",
+    "nearby_cities": ["Round Rock", "Austin"]
+  },
+  {
+    "city": "McKinney",
+    "zip_codes": ["75069", "75071"],
+    "water_hardness": "Moderate",
+    "soil_type": "Blackland clay",
+    "freeze_risk": "High",
+    "nearby_cities": ["Plano", "Frisco"]
+  },
+  {
+    "city": "Denton",
+    "zip_codes": ["76201", "76210"],
+    "water_hardness": "Moderate",
+    "soil_type": "Clay, loam",
+    "freeze_risk": "High",
+    "nearby_cities": ["Lewisville", "Flower Mound"]
+  },
+  {
+    "city": "Midland",
+    "zip_codes": ["79701", "79707"],
+    "water_hardness": "Very hard",
+    "soil_type": "Sandy loam, clay",
+    "freeze_risk": "High",
+    "nearby_cities": ["Odessa", "Big Spring"]
+  }
+]
