@@ -3,8 +3,8 @@ name: Build and Deploy Static Pages
 on:
   push:
     branches: [ main ]
-  paths:
-    - 'data/cities.json'
+    paths:
+      - 'data/cities.json'
 
 jobs:
   build_and_deploy:
