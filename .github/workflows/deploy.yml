@@ -2,8 +2,8 @@ name: Build and Deploy Static Pages
 
 on:
   push:
-    branches: [ main ]
-    paths:
+    branches: [master]
+        paths:
       - 'data/cities.json'
 
 jobs:
