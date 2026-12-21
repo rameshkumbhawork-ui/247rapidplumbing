@@ -1,24 +1,22 @@
-const fs = require('fs-extra');
 const path = require('path');
 
 async function buildSite() {
   console.log('Starting static site build...');
-  
-  // Read config
-  const siteData = await fs.readJson('./data/sites.json');
-  
+
   // Ensure public directory exists
   await fs.ensureDir('./public');
 
+  // Read config
+  const siteData = await fs.readJson('./data/sites.json');
+
   // Generate sitemap.xml
-  let sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-  sitemap += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
-  sitemap += `  <url><loc>${siteData.domain}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>\n`;
-  
+  let sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
+  sitemap += `  <url><loc>${siteData.domain}</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>\n`;
+
   for (const city of siteData.cities) {
     sitemap += `  <url><loc>${siteData.domain}/${city.slug}.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>\n`;
   }
-  
+
   sitemap += `</urlset>`;
   await fs.writeFile('./public/sitemap.xml', sitemap);
   console.log('Generated public/sitemap.xml');
@@ -29,15 +27,15 @@ async function buildSite() {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Emergency Plumbing Referral Network | ${siteData.brand}</title>
-  <link rel="canonical" href="${siteData.domain}/" />
+  <title>247RapidPlumbing Referral Network | ${siteData.brand}</title>
+  <link rel="canonical" href="${siteData.domain}" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "PlumbingService",
     "name": "${siteData.brand}",
-    "telephone": "${siteData.trackingPhoneHref.replace('tel:', '')}",
-    "priceRange": "$$"
+    "areaServed": ${JSON.stringify(siteData.cities.map(c => c.name))},
+    "telephone": "${siteData.trackingPhoneHref.replace('tel:', '')}"
   }
   </script>
 </head>
@@ -50,7 +48,7 @@ async function buildSite() {
 </html>`;
 
   await fs.writeFile('./public/index.html', indexHtml);
-  
+
   // Generate city pages
   for (const city of siteData.cities) {
     const cityHtml = `<!DOCTYPE html>
@@ -64,8 +62,8 @@ async function buildSite() {
   {
     "@context": "https://schema.org",
     "@type": "PlumbingService",
-    "name": "${siteData.brand} - ${city.name}",
-    "areaServed": "${city.name}, ${city.state}",
+    "name": "${siteData.brand}",
+    "areaServed": "${city.name}",
     "telephone": "${siteData.trackingPhoneHref.replace('tel:', '')}"
   }
   </script>
