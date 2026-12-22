@@ -79,6 +79,387 @@
         "slab": "$465 – $1,200 (Daytime) | $535 – $1,380 (Night/Weekend)",
         "toilet": "$130 – $245 (Daytime) | $150 – $285 (Night/Weekend)"
       }
+    }, 
+        {
+      "name": "New Braunfels",
+      "state": "TX",
+      "slug": "new-braunfels-tx",
+      "county": "Comal County",
+      "zip_codes": ["78130", "78132"],
+      "water_source": "Comal Springs & Edwards Aquifer",
+      "water_hardness": "14–17 GPG (Very Hard)",
+      "soil_type": "Hill Country Limestone & Clay Loam",
+      "freeze_risk": "High calcium buildup scales tankless water heaters while sudden freezes stress exterior lines.",
+      "neighborhoods": "Downtown New Braunfels, Gruene, Canyon Lake, Creekside, and Veramendi",
+      "rates": {
+        "burst": "$185 – $355 (Daytime) | $215 – $410 (Night/Weekend)",
+        "sewer": "$150 – $290 (Daytime) | $175 – $335 (Night/Weekend)",
+        "heater": "$255 – $610 (Daytime) | $295 – $705 (Night/Weekend)",
+        "slab": "$470 – $1,220 (Daytime) | $540 – $1,405 (Night/Weekend)",
+        "toilet": "$130 – $250 (Daytime) | $150 – $290 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "San Marcos",
+      "state": "TX",
+      "slug": "san-marcos-tx",
+      "county": "Hays County",
+      "zip_codes": ["78666", "78667"],
+      "water_source": "San Marcos River & Canyon Lake",
+      "water_hardness": "13–16 GPG (Hard)",
+      "soil_type": "Blackland Clay & Balcones Fault Limestone",
+      "freeze_risk": "Expansive clay shifting along the I-35 corridor frequently stresses underground PVC and cast-iron pipes.",
+      "neighborhoods": "Downtown San Marcos, Blanco Gardens, Kissing Tree, Willow Creek, and Redwood",
+      "rates": {
+        "burst": "$180 – $350 (Daytime) | $210 – $405 (Night/Weekend)",
+        "sewer": "$145 – $285 (Daytime) | $170 – $330 (Night/Weekend)",
+        "heater": "$250 – $595 (Daytime) | $290 – $685 (Night/Weekend)",
+        "slab": "$460 – $1,190 (Daytime) | $530 – $1,370 (Night/Weekend)",
+        "toilet": "$125 – $245 (Daytime) | $145 – $285 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Georgetown",
+      "state": "TX",
+      "slug": "georgetown-tx",
+      "county": "Williamson County",
+      "zip_codes": ["78626", "78628", "78633"],
+      "water_source": "Lake Georgetown & Brazos River Authority",
+      "water_hardness": "15–18 GPG (Very Hard)",
+      "soil_type": "Rocky Edwards Limestone & Clay",
+      "freeze_risk": "Hard limestone water accelerates water heater corrosion, while winter freeze snaps burst exposed hose bibs.",
+      "neighborhoods": "Sun City, Old Town Georgetown, Berry Creek, Serenada, and Teravista",
+      "rates": {
+        "burst": "$190 – $365 (Daytime) | $220 – $420 (Night/Weekend)",
+        "sewer": "$155 – $300 (Daytime) | $180 – $345 (Night/Weekend)",
+        "heater": "$265 – $630 (Daytime) | $305 – $725 (Night/Weekend)",
+        "slab": "$485 – $1,260 (Daytime) | $560 – $1,450 (Night/Weekend)",
+        "toilet": "$135 – $255 (Daytime) | $155 – $295 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "McKinney",
+      "state": "TX",
+      "slug": "mckinney-tx",
+      "county": "Collin County",
+      "zip_codes": ["75069", "75070", "75071"],
+      "water_source": "North Texas Municipal Water District (Lavon Lake)",
+      "water_hardness": "10–14 GPG (Moderately Hard)",
+      "soil_type": "Expansive Blackland Clay",
+      "freeze_risk": "Severe North Texas clay soil expansion and winter sub-freezing fronts regularly cause under-slab leaks.",
+      "neighborhoods": "Historic Downtown McKinney, Stonebridge Ranch, Craig Ranch, Adriatica, and Eldorado",
+      "rates": {
+        "burst": "$195 – $375 (Daytime) | $225 – $430 (Night/Weekend)",
+        "sewer": "$160 – $310 (Daytime) | $185 – $355 (Night/Weekend)",
+        "heater": "$275 – $650 (Daytime) | $315 – $750 (Night/Weekend)",
+        "slab": "$500 – $1,300 (Daytime) | $575 – $1,495 (Night/Weekend)",
+        "toilet": "$135 – $260 (Daytime) | $155 – $300 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Denton",
+      "state": "TX",
+      "slug": "denton-tx",
+      "county": "Denton County",
+      "zip_codes": ["76201", "76205", "76210"],
+      "water_source": "Lake Ray Roberts & Lake Lewisville",
+      "water_hardness": "11–14 GPG (Hard)",
+      "soil_type": "Clay Loam & Cross Timbers Sandstone",
+      "freeze_risk": "North Texas winter cold snaps and shifting foundation soils frequently rupture older copper supply lines.",
+      "neighborhoods": "Downtown Denton, Robson Ranch, Southridge, Idiot's Hill, and Corinth",
+      "rates": {
+        "burst": "$185 – $360 (Daytime) | $215 – $415 (Night/Weekend)",
+        "sewer": "$150 – $295 (Daytime) | $175 – $340 (Night/Weekend)",
+        "heater": "$260 – $620 (Daytime) | $300 – $715 (Night/Weekend)",
+        "slab": "$475 – $1,240 (Daytime) | $545 – $1,425 (Night/Weekend)",
+        "toilet": "$130 – $250 (Daytime) | $150 – $290 (Night/Weekend)"
+      }
+    }, 
+        {
+      "name": "Midland",
+      "state": "TX",
+      "slug": "midland-tx",
+      "county": "Midland County",
+      "zip_codes": ["79701", "79705", "79707"],
+      "water_source": "Colorado River Municipal Water District",
+      "water_hardness": "18–24 GPG (Extremely Hard)",
+      "soil_type": "Permian Basin Sandy Loam & Caliche",
+      "freeze_risk": "Extreme mineral hardness rapidly scales water heaters, while desert winter cold snaps freeze exposed pipes.",
+      "neighborhoods": "Downtown Midland, Grasslands, Grassland Estates, Saddle Club, and Green Tree",
+      "rates": {
+        "burst": "$195 – $380 (Daytime) | $225 – $435 (Night/Weekend)",
+        "sewer": "$160 – $310 (Daytime) | $185 – $355 (Night/Weekend)",
+        "heater": "$280 – $660 (Daytime) | $320 – $760 (Night/Weekend)",
+        "slab": "$510 – $1,320 (Daytime) | $585 – $1,515 (Night/Weekend)",
+        "toilet": "$140 – $265 (Daytime) | $160 – $305 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Odessa",
+      "state": "TX",
+      "slug": "odessa-tx",
+      "county": "Ector County",
+      "zip_codes": ["79761", "79762", "79764"],
+      "water_source": "Lake Ivie & Colorado River District",
+      "water_hardness": "19–25 GPG (Extremely Hard)",
+      "soil_type": "Alkaline Caliche & Clay Loam",
+      "freeze_risk": "High alkaline mineral deposits corrode older galvanized and copper pipes across Ector County.",
+      "neighborhoods": "Downtown Odessa, Mission Dorado, Parks Bell Ranch, Sherwood, and West Odessa",
+      "rates": {
+        "burst": "$190 – $370 (Daytime) | $220 – $425 (Night/Weekend)",
+        "sewer": "$155 – $300 (Daytime) | $180 – $345 (Night/Weekend)",
+        "heater": "$270 – $640 (Daytime) | $310 – $735 (Night/Weekend)",
+        "slab": "$495 – $1,290 (Daytime) | $570 – $1,485 (Night/Weekend)",
+        "toilet": "$135 – $255 (Daytime) | $155 – $295 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Temple",
+      "state": "TX",
+      "slug": "temple-tx",
+      "county": "Bell County",
+      "zip_codes": ["76501", "76502", "76504"],
+      "water_source": "Leon River & Belton Lake",
+      "water_hardness": "11–15 GPG (Hard)",
+      "soil_type": "Blackland Clay & Austin Chalk",
+      "freeze_risk": "Shifting Bell County clay soils and winter freezes along I-35 frequently cause slab leaks and pipe bursts.",
+      "neighborhoods": "Downtown Temple, Wildflower, Canyon Creek, Western Hills, and Morgan's Point",
+      "rates": {
+        "burst": "$175 – $345 (Daytime) | $205 – $395 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$245 – $585 (Daytime) | $285 – $675 (Night/Weekend)",
+        "slab": "$455 – $1,175 (Daytime) | $525 – $1,350 (Night/Weekend)",
+        "toilet": "$125 – $240 (Daytime) | $145 – $275 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Killeen",
+      "state": "TX",
+      "slug": "killeen-tx",
+      "county": "Bell County",
+      "zip_codes": ["76541", "76542", "76549"],
+      "water_source": "Belton Lake & Stillhouse Hollow Lake",
+      "water_hardness": "11–14 GPG (Hard)",
+      "soil_type": "Limestone & Expansive Clay",
+      "freeze_risk": "Rocky limestone soil shifting and winter cold fronts frequently rupture exterior water lines and heaters.",
+      "neighborhoods": "Downtown Killeen, Harker Heights, Yowell Ranch, Trimmier, and Fort Cavazos Area",
+      "rates": {
+        "burst": "$175 – $340 (Daytime) | $205 – $390 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$240 – $580 (Daytime) | $280 – $670 (Night/Weekend)",
+        "slab": "$450 – $1,160 (Daytime) | $520 – $1,335 (Night/Weekend)",
+        "toilet": "$125 – $240 (Daytime) | $145 – $275 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Bryan",
+      "state": "TX",
+      "slug": "bryan-tx",
+      "county": "Brazos County",
+      "zip_codes": ["77801", "77802", "77803"],
+      "water_source": "Simsboro Aquifer Deep Wells",
+      "water_hardness": "8–12 GPG (Moderately Hard)",
+      "soil_type": "Brazos Valley Clay & Sandy Loam",
+      "freeze_risk": "High water pressure from deep aquifer wells and clay soil movement stress residential supply valves.",
+      "neighborhoods": "Historic Downtown Bryan, Traditions, Miramont, Briarcrest, and Copperfield",
+      "rates": {
+        "burst": "$180 – $350 (Daytime) | $210 – $405 (Night/Weekend)",
+        "sewer": "$145 – $285 (Daytime) | $170 – $330 (Night/Weekend)",
+        "heater": "$250 – $595 (Daytime) | $290 – $685 (Night/Weekend)",
+        "slab": "$460 – $1,190 (Daytime) | $530 – $1,370 (Night/Weekend)",
+        "toilet": "$125 – $245 (Daytime) | $145 – $285 (Night/Weekend)"
+      }
+    }, 
+        {
+      "name": "College Station",
+      "state": "TX",
+      "slug": "college-station-tx",
+      "county": "Brazos County",
+      "zip_codes": ["77840", "77845"],
+      "water_source": "Simsboro & Sparta Aquifers",
+      "water_hardness": "7–11 GPG (Moderately Hard)",
+      "soil_type": "Expansive Clay & Sandy Loam",
+      "freeze_risk": "Shifting Brazos Valley clay soils and sudden winter cold fronts frequently stress slab lines and water heaters.",
+      "neighborhoods": "Northgate, Southwood Valley, Castlegate, Pebble Creek, and Greens Prairie",
+      "rates": {
+        "burst": "$180 – $355 (Daytime) | $210 – $410 (Night/Weekend)",
+        "sewer": "$150 – $290 (Daytime) | $175 – $335 (Night/Weekend)",
+        "heater": "$255 – $610 (Daytime) | $295 – $705 (Night/Weekend)",
+        "slab": "$470 – $1,210 (Daytime) | $540 – $1,390 (Night/Weekend)",
+        "toilet": "$130 – $250 (Daytime) | $150 – $290 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Tyler",
+      "state": "TX",
+      "slug": "tyler-tx",
+      "county": "Smith County",
+      "zip_codes": ["75701", "75702", "75703"],
+      "water_source": "Lake Palestine & Lake Tyler",
+      "water_hardness": "5–8 GPG (Moderate)",
+      "soil_type": "East Texas Red Clay & Piney Woods Sand",
+      "freeze_risk": "Heavy tree roots in East Texas soil frequently invade older clay sewer lines, while winter freezes burst exposed pipes.",
+      "neighborhoods": "Azalea District, Hollytree, The Cascades, Cumberland, and Whitehouse Area",
+      "rates": {
+        "burst": "$175 – $345 (Daytime) | $205 – $395 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$245 – $590 (Daytime) | $285 – $680 (Night/Weekend)",
+        "slab": "$455 – $1,180 (Daytime) | $525 – $1,355 (Night/Weekend)",
+        "toilet": "$125 – $240 (Daytime) | $145 – $275 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Longview",
+      "state": "TX",
+      "slug": "longview-tx",
+      "county": "Gregg County",
+      "zip_codes": ["75601", "75604", "75605"],
+      "water_source": "Lake O' the Pines & Sabine River",
+      "water_hardness": "4–7 GPG (Slightly Hard)",
+      "soil_type": "Red Clay & Sandy Loam",
+      "freeze_risk": "Piney Woods root intrusion and seasonal East Texas storms regularly cause main sewer backups and sump failures.",
+      "neighborhoods": "Spring Hill, Pine Tree, Downtown Longview, Lakeport, and Hallsville Area",
+      "rates": {
+        "burst": "$170 – $335 (Daytime) | $195 – $385 (Night/Weekend)",
+        "sewer": "$140 – $275 (Daytime) | $165 – $315 (Night/Weekend)",
+        "heater": "$240 – $575 (Daytime) | $275 – $660 (Night/Weekend)",
+        "slab": "$445 – $1,150 (Daytime) | $510 – $1,325 (Night/Weekend)",
+        "toilet": "$120 – $235 (Daytime) | $140 – $270 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Waco",
+      "state": "TX",
+      "slug": "waco-tx",
+      "county": "McLennan County",
+      "zip_codes": ["76701", "76706", "76710"],
+      "water_source": "Lake Waco & Brazos River",
+      "water_hardness": "10–14 GPG (Hard)",
+      "soil_type": "Blackland Clay & Chalk",
+      "freeze_risk": "Expansive Brazos Valley clay shifting and winter cold fronts along I-35 frequently damage slab plumbing.",
+      "neighborhoods": "Downtown Waco, Woodway, Hewitt, China Spring, and Baylor University Area",
+      "rates": {
+        "burst": "$180 – $350 (Daytime) | $210 – $405 (Night/Weekend)",
+        "sewer": "$145 – $285 (Daytime) | $170 – $330 (Night/Weekend)",
+        "heater": "$250 – $595 (Daytime) | $290 – $685 (Night/Weekend)",
+        "slab": "$460 – $1,190 (Daytime) | $530 – $1,370 (Night/Weekend)",
+        "toilet": "$125 – $245 (Daytime) | $145 – $285 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Abilene",
+      "state": "TX",
+      "slug": "abilene-tx",
+      "county": "Taylor County",
+      "zip_codes": ["79601", "79602", "79606"],
+      "water_source": "Lake Fort Phantom Hill & Hubbard Creek",
+      "water_hardness": "14–18 GPG (Very Hard)",
+      "soil_type": "West Central Texas Clay & Red Beds",
+      "freeze_risk": "Hard mineral scaling and severe West Texas winter freezes frequently rupture exterior pipes and water heaters.",
+      "neighborhoods": "Downtown Abilene, Wylie, Lytle Shores, Elmwood, and Potosi",
+      "rates": {
+        "burst": "$175 – $345 (Daytime) | $205 – $395 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$245 – $585 (Daytime) | $285 – $675 (Night/Weekend)",
+        "slab": "$455 – $1,175 (Daytime) | $525 – $1,350 (Night/Weekend)",
+        "toilet": "$125 – $240 (Daytime) | $145 – $275 (Night/Weekend)"
+      }
+    }, 
+        {
+      "name": "San Angelo",
+      "state": "TX",
+      "slug": "san-angelo-tx",
+      "county": "Tom Green County",
+      "zip_codes": ["76901", "76903", "76904"],
+      "water_source": "Concho River & O.H. Ivie Reservoir",
+      "water_hardness": "16–21 GPG (Very Hard)",
+      "soil_type": "Concho Valley Clay & Caliche",
+      "freeze_risk": "High mineral hardness scales tankless heaters rapidly while Concho Valley freezes burst exposed supply lines.",
+      "neighborhoods": "Downtown San Angelo, Southland, Bluffs, Bentwood, and Lake Nasworthy",
+      "rates": {
+        "burst": "$175 – $345 (Daytime) | $205 – $395 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$245 – $585 (Daytime) | $285 – $675 (Night/Weekend)",
+        "slab": "$455 – $1,175 (Daytime) | $525 – $1,350 (Night/Weekend)",
+        "toilet": "$125 – $240 (Daytime) | $145 – $275 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Wichita Falls",
+      "state": "TX",
+      "slug": "wichita-falls-tx",
+      "county": "Wichita County",
+      "zip_codes": ["76301", "76308", "76310"],
+      "water_source": "Lake Arrowhead & Lake Kickapoo",
+      "water_hardness": "12–16 GPG (Hard)",
+      "soil_type": "Red River Clay & Loam",
+      "freeze_risk": "Severe North Texas winter cold fronts and shifting Red River clay frequently cause pipe bursts and slab leaks.",
+      "neighborhoods": "Downtown Wichita Falls, Faith Village, Tanglewood, Country Club, and Sheppard AFB Area",
+      "rates": {
+        "burst": "$175 – $340 (Daytime) | $205 – $390 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$240 – $580 (Daytime) | $280 – $670 (Night/Weekend)",
+        "slab": "$450 – $1,160 (Daytime) | $520 – $1,335 (Night/Weekend)",
+        "toilet": "$125 – $240 (Daytime) | $145 – $275 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Victoria",
+      "state": "TX",
+      "slug": "victoria-tx",
+      "county": "Victoria County",
+      "zip_codes": ["77901", "77904", "77905"],
+      "water_source": "Guadalupe River & Gulf Coast Aquifer",
+      "water_hardness": "10–14 GPG (Hard)",
+      "soil_type": "Coastal Clay & Alluvial Loam",
+      "freeze_risk": "High coastal water tables, heavy tropical rainstorms, and clay shifting frequently stress sewer mains and sump pumps.",
+      "neighborhoods": "Downtown Victoria, Tanglewood, Spring Creek, Colony Creek, and Quail Creek",
+      "rates": {
+        "burst": "$175 – $345 (Daytime) | $205 – $395 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$245 – $585 (Daytime) | $285 – $675 (Night/Weekend)",
+        "slab": "$455 – $1,175 (Daytime) | $525 – $1,350 (Night/Weekend)",
+        "toilet": "$125 – $240 (Daytime) | $145 – $275 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Corpus Christi",
+      "state": "TX",
+      "slug": "corpus-christi-tx",
+      "county": "Nueces County",
+      "zip_codes": ["78401", "78411", "78412", "78418"],
+      "water_source": "Lake Corpus Christi & Choke Canyon Reservoir",
+      "water_hardness": "11–15 GPG (Hard)",
+      "soil_type": "Coastal Victoria Clay & Sandy Soil",
+      "freeze_risk": "Salt-air corrosion, high water tables, and shifting coastal clay regularly damage older supply lines and slab pipes.",
+      "neighborhoods": "Southside, Calallen, Flour Bluff, Padre Island, and Annaville",
+      "rates": {
+        "burst": "$185 – $360 (Daytime) | $215 – $415 (Night/Weekend)",
+        "sewer": "$150 – $295 (Daytime) | $175 – $340 (Night/Weekend)",
+        "heater": "$260 – $620 (Daytime) | $300 – $715 (Night/Weekend)",
+        "slab": "$475 – $1,240 (Daytime) | $545 – $1,425 (Night/Weekend)",
+        "toilet": "$130 – $250 (Daytime) | $150 – $290 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Lubbock",
+      "state": "TX",
+      "slug": "lubbock-tx",
+      "county": "Lubbock County",
+      "zip_codes": ["79401", "79413", "79423", "79424"],
+      "water_source": "Lake Alan Henry & Ogallala Aquifer",
+      "water_hardness": "15–20 GPG (Very Hard)",
+      "soil_type": "South Plains Sandy Clay Loam & Caliche",
+      "freeze_risk": "Sub-freezing Panhandle winter nights and hard mineral scale frequently burst exterior lines and water heaters.",
+      "neighborhoods": "Tech Terrace, Lakeridge, Rush, Kingsgate, and Wolfforth Area",
+      "rates": {
+        "burst": "$180 – $350 (Daytime) | $210 – $405 (Night/Weekend)",
+        "sewer": "$145 – $285 (Daytime) | $170 – $330 (Night/Weekend)",
+        "heater": "$250 – $600 (Daytime) | $290 – $690 (Night/Weekend)",
+        "slab": "$465 – $1,200 (Daytime) | $535 – $1,380 (Night/Weekend)",
+        "toilet": "$130 – $245 (Daytime) | $150 – $285 (Night/Weekend)"
+      }
     }
+
   ]
 }
