@@ -10,7 +10,8 @@ function buildSite() {
   const phoneClean = phoneHref.replace('tel:', '');
 
   // 1. Generate sitemap.xml
-  let sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n`;
+    const smNs = 'http://sitemaps.org' + '/schemas/sitemap/0.9';
+  let sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="${smNs}">\n`;
   sitemap += `  <url><loc>${domain}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>\n`;
   for (const city of cities) {
     sitemap += `  <url><loc>${domain}/${city.slug}.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>\n`;
