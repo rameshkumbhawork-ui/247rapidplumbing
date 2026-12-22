@@ -1,23 +1,35 @@
-name: Deploy Site
+name: Auto Build and Deploy Pages
 on:
   push:
     branches:
       - master
+    paths:
+      - 'data/cities.json'
+      - 'build.js'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  build-and-commit:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v3
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
 
-      - name: Install and Build
+      - name: Generate All City Pages & Sitemap
+        run: node build.js
+
+      - name: Auto Commit Generated Files
         run: |
-          npm install
-          node build.js
-
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add index.html *-tx.html sitemap.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-build city pages" && git push)
