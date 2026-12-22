@@ -1,52 +1,84 @@
-
-  {
-    "city": "New Braunfels",
-    "zip_codes": ["78130", "78132"],
-    "water_hardness": "Hard",
-    "soil_type": "Clay loam",
-    "freeze_risk": "Moderate",
-    "nearby_cities": ["San Antonio", "San Marcos"]
-  },
-  {
-    "city": "San Marcos",
-    "zip_codes": ["78666", "78667"],
-    "water_hardness": "Moderate",
-    "soil_type": "Blackland clay",
-    "freeze_risk": "Moderate",
-    "nearby_cities": ["New Braunfels", "Austin"]
-  },
-  {
-    "city": "Georgetown",
-    "zip_codes": ["78626", "78633"],
-    "water_hardness": "Hard",
-    "soil_type": "Rocky, limestone",
-    "freeze_risk": "Moderate",
-    "nearby_cities": ["Round Rock", "Austin"]
-  },
-  {
-    "city": "McKinney",
-    "zip_codes": ["75069", "75071"],
-    "water_hardness": "Moderate",
-    "soil_type": "Blackland clay",
-    "freeze_risk": "High",
-    "nearby_cities": ["Plano", "Frisco"]
-  },
-  {
-    "city": "Denton",
-    "zip_codes": ["76201", "76210"],
-    "water_hardness": "Moderate",
-    "soil_type": "Clay, loam",
-    "freeze_risk": "High",
-    "nearby_cities": ["Lewisville", "Flower Mound"]
-  },
-  {
-    "city": "Midland",
-    "zip_codes": ["79701", "79707"],
-    "water_hardness": "Very hard",
-    "soil_type": "Sandy loam, clay",
-    "freeze_risk": "High",
-    "nearby_cities": ["Odessa", "Big Spring"]
-  }
-]
- 
-
+{
+  "brand": "247RapidPlumbingUSA",
+  "domain": "https://247rapidplumbingusa.com",
+  "phoneDisplay": "(800) 555-0199",
+  "phoneHref": "tel:+18005550199",
+  "cities": [
+    {
+      "name": "Kerrville",
+      "state": "TX",
+      "slug": "kerrville-tx",
+      "county": "Kerr County",
+      "zip_codes": ["78028", "78029"],
+      "water_source": "Guadalupe River & Edwards Aquifer",
+      "water_hardness": "14–18 GPG (Very Hard)",
+      "soil_type": "Hill Country Limestone & Clay",
+      "freeze_risk": "Sudden winter cold fronts frequently rupture exterior hose bibs and uninsulated pipes.",
+      "neighborhoods": "Downtown Kerrville, Riverhill, Comanche Trace, Tierra Linda, and Ingram",
+      "rates": {
+        "burst": "$185 – $360 (Daytime) | $215 – $415 (Night/Weekend)",
+        "sewer": "$150 – $295 (Daytime) | $175 – $340 (Night/Weekend)",
+        "heater": "$260 – $620 (Daytime) | $300 – $715 (Night/Weekend)",
+        "slab": "$475 – $1,250 (Daytime) | $545 – $1,440 (Night/Weekend)",
+        "toilet": "$130 – $250 (Daytime) | $150 – $290 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Seguin",
+      "state": "TX",
+      "slug": "seguin-tx",
+      "county": "Guadalupe County",
+      "zip_codes": ["78155", "78156"],
+      "water_source": "Guadalupe River Valley",
+      "water_hardness": "12–16 GPG (Hard)",
+      "soil_type": "Expansive Blackland Clay",
+      "freeze_risk": "Shifting Blackland clay soil swells during rains and shrinks in droughts, cracking underground pipes.",
+      "neighborhoods": "Downtown Seguin, Lake McQueeney, Geronimo, Kingsbury, and Navarro",
+      "rates": {
+        "burst": "$175 – $340 (Daytime) | $205 – $390 (Night/Weekend)",
+        "sewer": "$145 – $280 (Daytime) | $170 – $325 (Night/Weekend)",
+        "heater": "$240 – $580 (Daytime) | $280 – $670 (Night/Weekend)",
+        "slab": "$450 – $1,150 (Daytime) | $520 – $1,325 (Night/Weekend)",
+        "toilet": "$125 – $245 (Daytime) | $145 – $285 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Boerne",
+      "state": "TX",
+      "slug": "boerne-tx",
+      "county": "Kendall County",
+      "zip_codes": ["78006", "78015"],
+      "water_source": "Trinity & Edwards Aquifer",
+      "water_hardness": "15–19 GPG (Very Hard)",
+      "soil_type": "Shallow Hill Country Limestone",
+      "freeze_risk": "High mineral scale and winter freeze snaps along I-10 regularly stress tankless heaters and supply lines.",
+      "neighborhoods": "Downtown Boerne, Fair Oaks Ranch, Cordillera Ranch, Esperanza, and Menger Springs",
+      "rates": {
+        "burst": "$190 – $370 (Daytime) | $220 – $425 (Night/Weekend)",
+        "sewer": "$155 – $305 (Daytime) | $180 – $350 (Night/Weekend)",
+        "heater": "$270 – $640 (Daytime) | $310 – $735 (Night/Weekend)",
+        "slab": "$490 – $1,280 (Daytime) | $565 – $1,475 (Night/Weekend)",
+        "toilet": "$135 – $255 (Daytime) | $155 – $295 (Night/Weekend)"
+      }
+    },
+    {
+      "name": "Waxahachie",
+      "state": "TX",
+      "slug": "waxahachie-tx",
+      "county": "Ellis County",
+      "zip_codes": ["75165", "75167"],
+      "water_source": "Lake Bardwell & Howard Road Plant",
+      "water_hardness": "11–15 GPG (Hard)",
+      "soil_type": "Blackland Prairie Clay",
+      "freeze_risk": "Expansive Ellis County clay soil and North Texas winter cold fronts frequently cause slab and pipe leaks.",
+      "neighborhoods": "Downtown Waxahachie, North Grove, Buffalo Creek, Saddlebrook Estates, and Lake Waxahachie",
+      "rates": {
+        "burst": "$180 – $350 (Daytime) | $210 – $405 (Night/Weekend)",
+        "sewer": "$150 – $290 (Daytime) | $175 – $335 (Night/Weekend)",
+        "heater": "$250 – $600 (Daytime) | $290 – $690 (Night/Weekend)",
+        "slab": "$465 – $1,200 (Daytime) | $535 – $1,380 (Night/Weekend)",
+        "toilet": "$130 – $245 (Daytime) | $150 – $285 (Night/Weekend)"
+      }
+    }
+  ]
+}
