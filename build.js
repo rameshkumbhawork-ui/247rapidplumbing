@@ -316,4 +316,4 @@ ${cityLinksHtml}
 }
 
 buildSite();
-      '</head>',
+      
